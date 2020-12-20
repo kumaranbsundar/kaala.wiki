@@ -1,1 +1,1 @@
-Logical Arch - https://github.com/kumaranbsundar/kaala/wiki/Logical-Architecture
+[Logical Arch](https://github.com/kumaranbsundar/kaala/wiki/Logical-Architecture)
